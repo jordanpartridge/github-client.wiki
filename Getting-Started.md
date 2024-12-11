@@ -1,1 +1,0 @@
-Github client is designed with Laravel developer's in mind it's stongly typed with enums and my hope is that it is the easiest way to start brining github data into Laravel projecs.
